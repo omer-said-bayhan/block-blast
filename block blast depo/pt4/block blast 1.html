@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Block Blast</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="screen active" id="menuScreen">
+      <div class="menu-card">
+        <h1 class="logo">BLOCK BLAST</h1>
+        <p class="subtitle">Yeni nesil parlak tema, yumuşak geçişler ve optimize oyun döngüsüyle geliştirildi. Sekli surukleyip birak, satir/sutun temizle ve skoru buyut.</p>
+        <div class="stats">
+          <div class="stat-card">
+            <span class="label">En Yuksek Skor</span>
+            <strong id="menuBestScore">0</strong>
+          </div>
+          <div class="stat-card">
+            <span class="label">Son Skor</span>
+            <strong id="menuLastScore">0</strong>
+          </div>
+        </div>
+        <div class="btn-row">
+          <button class="btn-primary" id="startGameBtn">Oyunu Baslat</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" id="gameScreen">
+      <div class="floating-text" id="floatingText">+10</div>
+      <div class="game-shell">
+        <aside class="side-panel">
+          <span class="panel-title">Skor Paneli</span>
+          <div class="score-box">
+            <div class="score-card">
+              <span>Anlik Skor</span>
+              <strong id="scoreValue">0</strong>
+            </div>
+            <div class="score-card">
+              <span>En Iyi</span>
+              <strong id="bestValue">0</strong>
+            </div>
+          </div>
+        </aside>
+
+        <div class="board-wrap">
+          <div class="board" id="board"></div>
+        </div>
+
+        <div class="pieces-area">
+          <span class="panel-title">Sekiller</span>
+          <div class="pieces" id="pieces"></div>
+          <p class="hint">Sekli basili tutup tahtadaki uygun alana surukle ve birak.</p>
+        </div>
+
+        <div class="controls">
+          <button class="btn-secondary" id="menuBtn">Ana Menu</button>
+          <button class="btn-primary" id="restartBtn">Yeniden Baslat</button>
+        </div>
+      </div>
+
+      <div class="drag-preview" id="dragPreview"></div>
+
+      <div class="game-over-overlay" id="gameOverOverlay">
+        <div class="game-over-card">
+          <h2>Oyun Bitti</h2>
+          <p id="gameOverText">Skorun: 0</p>
+          <div class="btn-row">
+            <button class="btn-primary" id="playAgainBtn">Tekrar Oyna</button>
+            <button class="btn-secondary" id="goMenuBtn">Menuye Don</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
